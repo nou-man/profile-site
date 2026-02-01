@@ -1,9 +1,23 @@
 [
   {
     "id": 1,
-    "duration": "2024 - present",
-    "company": "Astro Community",
-    "title": "Astro Theme",
-    "description": "Existing as an Astro theme for anyone to use."
+    "duration": "Jul 2023 - Apr 2024",
+    "company": "GLUG PACE",
+    "title": "President",
+    "description": "Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
+  },
+  {
+    "id": 2,
+    "duration": "Aug 2023 - Sep 2023",
+    "company": "Compass Global Services",
+    "title": "Network Engineer Intern",
+    "description": "Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
+  },
+  {
+    "id": 3,
+    "duration": "Feb 2024 - Present",
+    "company": "Unicourt Inc.",
+    "title": "Software Engineer",
+    "description": "Developed and maintained web applications using React, NextJs, and Tailwind CSS. Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
   }
 ]

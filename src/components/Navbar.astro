@@ -16,7 +16,7 @@ const path = Astro.url.pathname;
     </li>
     <li class="nav-separator">/</li>
     <li>
-      <input id="search" type="text" placeholder="Search (Ctrl+K)" />
+      <input id="search" type="text" placeholder="Search (Click)" />
       <div id="search-results"></div>
     </li>
   </ul>
@@ -137,7 +137,7 @@ const path = Astro.url.pathname;
     if (window.matchMedia('(max-width: 640px)').matches) {
       searchElement.placeholder = 'Search';
     } else {
-      searchElement.placeholder = 'Search (Ctrl+K)';
+      searchElement.placeholder = 'Search (Click)';
     }
   }
 
@@ -181,6 +181,7 @@ const path = Astro.url.pathname;
 
   nav a:hover, nav a:focus-visible, nav a.active {
     background-color: var(--primary);
+    color: black;
     outline: none;
   }
 
@@ -196,8 +197,14 @@ const path = Astro.url.pathname;
     color: white;
   }
 
+  #search:hover {
+    background-color: var(--primary);
+    color: black;
+  }
+
   #search:focus {
     background-color: var(--primary);
+    color: black;
   }
 
   #search-results {
@@ -331,6 +338,7 @@ const path = Astro.url.pathname;
 
   #search-results a:hover, #search-results a:focus-visible {
     background-color: var(--primary);
+    color: black !important;
     outline: none;
   }
 

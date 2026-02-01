@@ -6,6 +6,24 @@
       "name": "github"
     },
     "text": "GitHub",
-    "link": "https://github.com/louisescher/spectre"
+    "link": "https://github.com/nou-man"
+  },
+  {
+    "id": 2,
+    "icon": {
+      "type": "lucide",
+      "name": "linkedin"
+    },
+    "text": "LinkedIn",
+    "link": "https://in.linkedin.com/in/mohmdnouman"
+  },
+  {
+    "id": 3,
+    "icon": {
+      "type": "lucide",
+      "name": "send"
+    },
+    "text": "Telegram",
+    "link": "https://t.me/yesamnouman"
   }
 ]
