@@ -35,8 +35,8 @@ const config = defineConfig({
       name: 'Mohammed Nouman',
       openGraph: {
         home: {
-          title: 'Nouman',
-          description: 'A minimalistic theme for Astro.'
+          title: 'Mohammed Nouman',
+          description: 'ML engineer shipping transformers, embeddings, and LLM pipelines from notebook to production.'
         },
         blog: {
           title: 'Blog',

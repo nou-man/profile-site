@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "section": "technical",
+    "category": "Model Training",
+    "items": "Transformer fine-tuning, hierarchical architectures, loss functions picked for the task — not the tutorial."
+  },
+  {
+    "id": 2,
+    "section": "technical",
+    "category": "Representation Learning",
+    "items": "Contrastive loss, hard-negative mining, embedding spaces that actually separate near-duplicates."
+  },
+  {
+    "id": 3,
+    "section": "technical",
+    "category": "Vector Search",
+    "items": "ANN indexes at million-record scale — FAISS/HNSW, sub-second retrieval."
+  },
+  {
+    "id": 4,
+    "section": "technical",
+    "category": "MLOps & Cloud",
+    "items": "SageMaker endpoints, model registry, versioned rollouts, batch inference on AWS."
+  },
+  {
+    "id": 5,
+    "section": "technical",
+    "category": "LLM Systems",
+    "items": "Prompt-engineered extraction, multi-stage document pipelines, Bedrock at production scale."
+  },
+  {
+    "id": 6,
+    "section": "technical",
+    "category": "Stack",
+    "items": "PyTorch, HuggingFace, Django, Polars — the usual suspects, wired for legal data."
+  },
+  {
+    "id": 7,
+    "section": "language",
+    "category": "English",
+    "items": "Read, Write, Speak"
+  },
+  {
+    "id": 8,
+    "section": "language",
+    "category": "Hindi",
+    "items": "Read, Write, Speak"
+  },
+  {
+    "id": 9,
+    "section": "language",
+    "category": "Kannada",
+    "items": "Read, Write, Speak"
+  }
+]

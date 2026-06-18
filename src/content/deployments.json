@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "pid": "4415",
+    "name": "heln.train",
+    "status": "running",
+    "signal": "hierarchical classifiers for nested taxonomies — category → subcategory → type"
+  },
+  {
+    "id": 2,
+    "pid": "4416",
+    "name": "entity.resolver",
+    "status": "running",
+    "signal": "supcon + hard negatives → canonical records across millions of variants"
+  },
+  {
+    "id": 3,
+    "pid": "4417",
+    "name": "doc.extractor",
+    "status": "running",
+    "signal": "LLM pipelines chewing unstructured legal docs at batch scale"
+  },
+  {
+    "id": 4,
+    "pid": "4418",
+    "name": "sagemaker.deploy",
+    "status": "running",
+    "signal": "versioned endpoints · zero-disruption model swaps"
+  }
+]

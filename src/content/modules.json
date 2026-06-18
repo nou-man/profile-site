@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "pytorch" },
+  { "id": 2, "name": "transformers" },
+  { "id": 3, "name": "sentence-transformers" },
+  { "id": 4, "name": "faiss" },
+  { "id": 5, "name": "contrastive-loss" },
+  { "id": 6, "name": "sagemaker" },
+  { "id": 7, "name": "bedrock" },
+  { "id": 8, "name": "django" },
+  { "id": 9, "name": "huggingface" },
+  { "id": 10, "name": "vllm" },
+  { "id": 11, "name": "polars" },
+  { "id": 12, "name": "prompt-engineering" },
+  { "id": 13, "name": "hnsw" },
+  { "id": 14, "name": "mlops" },
+  { "id": 15, "name": "embeddings" }
+]

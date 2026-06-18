@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Speaker @ HackersMang",
+    "description": "Talked shop on supervised contrastive loss for entity resolution — applied research, community stage, zero hand-waving."
+  },
+  {
+    "id": 2,
+    "title": "Hackathon Winner",
+    "description": "Led the winning team at Hack to Future — 24 hours, one problem, ship or sleep (we shipped)."
+  },
+  {
+    "id": 3,
+    "title": "Scopus-indexed Research",
+    "description": "Co-authored \"AM THE EYE\" — published via Bentham Science, presented at MCEST-22."
+  },
+  {
+    "id": 4,
+    "title": "Workshop Lead",
+    "description": "Ran hands-on sessions on IoT/home automation and Kali Linux & security for engineering students."
+  }
+]

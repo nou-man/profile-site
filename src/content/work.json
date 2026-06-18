@@ -1,23 +1,23 @@
 [
   {
     "id": 1,
-    "duration": "Jul 2023 - Apr 2024",
-    "company": "GLUG PACE",
+    "duration": "Jun 2023 — Feb 2024",
+    "company": "GLUG PACE, P.A College of Engineering",
     "title": "President",
-    "description": "Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
+    "description": "Ran the campus GNU/Linux Users Group — FOSS workshops, FSMK collabs, and convincing students that sudo isn't the scariest command in the shell."
   },
   {
     "id": 2,
-    "duration": "Aug 2023 - Sep 2023",
-    "company": "Compass Global Services",
-    "title": "Network Engineer Intern",
-    "description": "Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
+    "duration": "Aug 2023 — Sep 2023",
+    "company": "Compass Global Services, Bangalore",
+    "title": "Network Engineering Intern",
+    "description": "Where bits meet copper — network renewals, enterprise firewalls, and watching Darktrace flag anomalies in a live environment. Also shipped their website redesign."
   },
   {
     "id": 3,
-    "duration": "Feb 2024 - Present",
-    "company": "Unicourt Inc.",
-    "title": "Software Engineer",
-    "description": "Developed and maintained web applications using React, NextJs, and Tailwind CSS. Developed and maintained web applications using React, NodeJs, and MongoDB. Worked with the team to develop and maintain web applications using React, NodeJs, and MongoDB. Created and maintained web applications using React, NodeJs, and MongoDB."
+    "duration": "Feb 2024 — Present",
+    "company": "Unicourt Inc, Mangalore",
+    "title": "Software Engineer (AI/ML)",
+    "description": "Applied R&D on legal data at scale — hierarchical classifiers, contrastive entity resolution, and LLM extraction pipelines. Own the full arc from notebook experiments to versioned SageMaker endpoints that swap without waking anyone at 3am."
   }
 ]
